@@ -152,12 +152,12 @@ h1 em{font-style:italic}
 .platforms-section h2{color:var(--white)}
 .platforms-section h2 em{color:var(--blue)}
 .platforms-section .lead{color:#888}
-.platform-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.platform-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:56px}
 .platform-card{border-radius:12px;padding:28px 24px;text-align:center;transition:all .2s;text-decoration:none;cursor:pointer}
 .platform-card.available{background:#111;border:1px solid #2a2a2a}
 .platform-card.available:hover{border-color:var(--blue);background:#0a0a1a}
 .platform-card.soon{background:#080808;border:1px dashed #1a1a1a;opacity:.7}
-.platform-illu{display:block;margin:0 auto 20px;width:80px;height:80px}
+.platform-illu{display:block;margin:0 auto 20px;width:80px;height:80px;object-fit:contain}
 .platform-name{font-family:var(--fm);font-size:14px;font-weight:500;color:var(--white);display:block;margin-bottom:6px}
 .platform-badge{display:inline-block;font-family:var(--fm);font-size:9px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:20px}
 .badge-live{background:rgba(0,82,255,.2);color:var(--blue);border:1px solid rgba(0,82,255,.3)}
@@ -213,7 +213,7 @@ h1 em{font-style:italic}
 .cta-section h2{color:var(--white)}
 .cta-section h2 em{color:rgba(255,255,255,.7);font-style:italic}
 .cta-section .lead{color:rgba(255,255,255,.75)}
-.cta-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
+.cta-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}.btn-cta-white,.btn-cta-outline{flex:0 0 auto;white-space:nowrap}.cta-btns svg{width:16px;height:16px;flex:none}
 .btn-cta-white{display:flex;align-items:center;gap:10px;background:var(--white);color:var(--blue);padding:14px 24px;border-radius:8px;text-decoration:none;font-family:var(--fm);font-size:12px;font-weight:500;letter-spacing:.05em;transition:all .15s}
 .btn-cta-white:hover{background:rgba(255,255,255,.9);transform:translateY(-1px)}
 .btn-cta-outline{display:flex;align-items:center;gap:10px;background:transparent;color:var(--white);padding:13px 22px;border-radius:8px;text-decoration:none;font-family:var(--fm);font-size:12px;font-weight:500;letter-spacing:.05em;border:1px solid rgba(255,255,255,.3);transition:all .15s}
@@ -276,7 +276,7 @@ footer{background:var(--black);padding:64px 48px 40px;border-top:1px solid #1a1a
     <span>Free · No account required</span>
   </div>
   <div class="topbar-right">
-    <span>Android & Windows — Available now · iOS & macOS — Coming Soon</span>
+    <span>Android, Windows, macOS & Linux — Available now · iOS — Coming Soon</span>
   </div>
 </div>
 
@@ -316,14 +316,14 @@ footer{background:var(--black);padding:64px 48px 40px;border-top:1px solid #1a1a
           See what's inside
         </a>
       </div>
-      <p class="hero-note">Android & Windows — Available now · iOS & macOS — Coming Soon · Free forever</p>
+      <p class="hero-note">Android, Windows, macOS & Linux — Available now · iOS — Coming Soon · Free forever</p>
       <div class="hero-stats">
         <div class="stat-item">
           <span class="stat-num">9</span>
           <span class="stat-lbl">Features</span>
         </div>
         <div class="stat-item">
-          <span class="stat-num">4</span>
+          <span class="stat-num">5</span>
           <span class="stat-lbl">Platforms</span>
         </div>
         <div class="stat-item">
@@ -714,66 +714,47 @@ footer{background:var(--black);padding:64px 48px 40px;border-top:1px solid #1a1a
 <section class="platforms-section" id="platforms">
   <div class="inner">
     <div class="sec-label reveal"><span class="sec-num">V · Platforms</span><span style="color:#333">005 / 008</span></div>
-    <h2 class="reveal">Android & Windows<br><em>available now.</em></h2>
-    <p class="lead reveal">Download Enclo free for Android and Windows today. iOS and macOS are coming soon — date to be announced.</p>
+    <h2 class="reveal">Four platforms<br><em>available now.</em></h2>
+    <p class="lead reveal">Download Enclo free for Android, Windows, macOS and Linux today. iOS is coming soon — date to be announced.</p>
 
     <div class="platform-grid reveal">
 
       <!-- Android - AVAILABLE -->
       <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-android.apk" class="platform-card available" onclick="trackDownload('android')">
-        <svg class="platform-illu" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-          <!-- Android robot -->
-          <line x1="30" y1="22" x2="23" y2="10" stroke="#3DDC84" stroke-width="3" stroke-linecap="round"/>
-          <line x1="50" y1="22" x2="57" y2="10" stroke="#3DDC84" stroke-width="3" stroke-linecap="round"/>
-          <path d="M18 40 A22 22 0 0 1 62 40 Z" fill="#3DDC84"/>
-          <circle cx="30" cy="34" r="3.5" fill="white"/>
-          <circle cx="50" cy="34" r="3.5" fill="white"/>
-          <rect x="18" y="40" width="44" height="26" rx="4" fill="#3DDC84"/>
-          <rect x="9" y="40" width="9" height="20" rx="4.5" fill="#3DDC84"/>
-          <rect x="62" y="40" width="9" height="20" rx="4.5" fill="#3DDC84"/>
-          <rect x="22" y="65" width="14" height="12" rx="7" fill="#3DDC84"/>
-          <rect x="44" y="65" width="14" height="12" rx="7" fill="#3DDC84"/>
-        </svg>
+        <img class="platform-illu" src="android.svg" alt="Android" width="80" height="80" loading="lazy" decoding="async">
         <span class="platform-name">Android</span>
         <span class="platform-badge badge-live">Download .apk</span>
       </a>
 
       <!-- Windows - AVAILABLE -->
       <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-windows-setup.exe" class="platform-card available" onclick="trackDownload('windows')">
-        <svg class="platform-illu" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-          <!-- Windows four-colour logo -->
-          <rect x="10" y="10" width="27" height="27" rx="2" fill="#F25022"/>
-          <rect x="43" y="10" width="27" height="27" rx="2" fill="#7FBA00"/>
-          <rect x="10" y="43" width="27" height="27" rx="2" fill="#00A4EF"/>
-          <rect x="43" y="43" width="27" height="27" rx="2" fill="#FFB900"/>
-        </svg>
+        <img class="platform-illu" src="windows.svg" alt="Windows" width="80" height="80" loading="lazy" decoding="async">
         <span class="platform-name">Windows</span>
         <span class="platform-badge badge-live">Download .exe</span>
       </a>
 
+      <!-- macOS - AVAILABLE -->
+      <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-macos.dmg" class="platform-card available" onclick="trackDownload('macos')">
+        <img class="platform-illu" src="macos.svg" alt="macOS" width="80" height="80" loading="lazy" decoding="async">
+        <span class="platform-name">macOS</span>
+        <span class="platform-badge badge-live">Download .dmg</span>
+      </a>
+
+      <!-- Linux - AVAILABLE -->
+      <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-linux-x64.tar.gz" class="platform-card available" onclick="trackDownload('linux')">
+        <img class="platform-illu" src="linux.svg" alt="Linux" width="80" height="80" loading="lazy" decoding="async">
+        <span class="platform-name">Linux</span>
+        <span class="platform-badge badge-live">Download .tar.gz</span>
+      </a>
+
       <!-- iOS - SOON -->
       <div class="platform-card soon">
-        <svg class="platform-illu" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-          <rect width="80" height="80" rx="18" fill="#007AFF"/>
-          <g transform="translate(16,8) scale(0.125)" fill="white">
-            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
-          </g>
-        </svg>
+        <img class="platform-illu" src="ios.png" alt="iOS" width="80" height="80" loading="lazy" decoding="async">
         <span class="platform-name">iOS</span>
         <span class="platform-badge badge-soon">Coming Soon</span>
       </div>
 
-      <!-- macOS - SOON -->
-      <div class="platform-card soon">
-        <svg class="platform-illu" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-          <rect width="80" height="80" rx="18" fill="#2C2C2E"/>
-          <g transform="translate(16,8) scale(0.125)" fill="white">
-            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
-          </g>
-        </svg>
-        <span class="platform-name">macOS</span>
-        <span class="platform-badge badge-soon">Coming Soon</span>
-      </div>
+    </div>
 
     </div>
   </div>
@@ -922,28 +903,36 @@ footer{background:var(--black);padding:64px 48px 40px;border-top:1px solid #1a1a
   <div class="cta-inner">
     <div class="reveal">
       <div class="sec-label"><span style="color:rgba(255,255,255,0.4)">VIII · Download</span><span style="color:rgba(255,255,255,0.2)">008 / 008</span></div>
-      <h2 style="font-size:clamp(40px,5vw,60px)">Available now<br><em>on Android & Windows.</em></h2>
-      <p class="lead" style="margin-bottom:0">Download Enclo free for Android and Windows today. iOS and macOS are on the way — leave your email and we'll let you know the moment they're ready.</p>
+      <h2 style="font-size:clamp(40px,5vw,60px)">Available now<br><em>on four platforms.</em></h2>
+      <p class="lead" style="margin-bottom:0">Download Enclo free for Android, Windows, macOS and Linux today. iOS is on the way — leave your email and we'll let you know the moment it's ready.</p>
       <div class="cta-btns">
-        <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-windows-setup.exe" class="btn-cta-white">
+        <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-windows-setup.exe" class="btn-cta-white" onclick="trackDownload('windows')">
           <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 4l8 8 8-8"/></svg>
           Download for Windows
         </a>
-        <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-android.apk" class="btn-cta-outline">
+        <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-android.apk" class="btn-cta-outline" onclick="trackDownload('android')">
           <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 4l8 8 8-8"/></svg>
           Download for Android
         </a>
+        <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-macos.dmg" class="btn-cta-outline" onclick="trackDownload('macos')">
+          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 4l8 8 8-8"/></svg>
+          Download for macOS
+        </a>
+        <a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-linux-x64.tar.gz" class="btn-cta-outline" onclick="trackDownload('linux')">
+          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 4l8 8 8-8"/></svg>
+          Download for Linux
+        </a>
       </div>
-      <p class="cta-note">Windows: unsigned installer — click "More info → Run anyway" on first launch. Android: allow "Install unknown apps" for your browser.</p>
+      <p class="cta-note">Windows: unsigned installer — click "More info → Run anyway" on first launch. macOS: right-click the app → Open → Open, once. Android: allow "Install unknown apps" for your browser. Linux: unpack and run ./install.sh, or ./enclo directly.</p>
     </div>
     <div class="reveal">
       <div class="cta-form" id="waitlistForm">
-        <label class="cta-label">Get notified — iOS & macOS</label>
+        <label class="cta-label">Get notified — iOS</label>
         <div class="cta-input-row">
           <input type="email" class="cta-input" placeholder="your@email.com" id="waitlistEmail"/>
           <button class="btn-cta-submit" id="waitlistBtn" onclick="submitWaitlist()">Notify me →</button>
         </div>
-        <p class="cta-note" style="margin-top:8px">No spam. One email when iOS/macOS is ready.</p>
+        <p class="cta-note" style="margin-top:8px">No spam. One email when iOS is ready.</p>
       </div>
       <p class="cta-success" id="waitlistSuccess">✦ You're on the list. We'll email you when it's ready.</p>
     </div>
@@ -981,8 +970,9 @@ footer{background:var(--black);padding:64px 48px 40px;border-top:1px solid #1a1a
       <ul class="footer-links">
         <li><a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-android.apk">Android</a></li>
         <li><a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-windows-setup.exe">Windows</a></li>
+        <li><a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-macos.dmg">macOS</a></li>
+        <li><a href="https://github.com/benjiDev19/enclo.app/releases/latest/download/Enclo-linux-x64.tar.gz">Linux</a></li>
         <li><a href="#download">iOS (Coming Soon)</a></li>
-        <li><a href="#download">macOS (Coming Soon)</a></li>
       </ul>
     </div>
   </div>
@@ -1045,7 +1035,7 @@ async function submitWaitlist(){
   try{
     await db.collection('waitlist').add({
       email:     email,
-      platform:  'ios_macos',
+      platform:  'ios',
       timestamp: firebase.firestore.FieldValue.serverTimestamp(),
       source:    'landing_page'
     });
